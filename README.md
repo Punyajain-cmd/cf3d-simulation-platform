@@ -12,4 +12,4 @@ This repository holds the workspace files flattened into one folder, plus compil
 
 ## Author
 
-Punya Malaiya Jain, IIT Madras · https://punyajain.vercel.app
+Punya Malaiya Jain, IIT Madras · https://punya-personal-site.vercel.app
